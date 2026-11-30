@@ -17,7 +17,7 @@
 Si quieres charlar sobre desarrollo web, recomendarme algún juego o pasarte a saludar por mis vídeos, por aquí me tienes:
 
 [![YouTube](https://img.shields.io/badge/YouTube-Mi_Canal_de_Videojuegos-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@cristian46jerez)
-[![Email](https://img.shields.io/badge/Email-Escríbeme-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-crisluque46@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Escríbeme-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:crisluque46@gmail.com)
 
 ---
 
